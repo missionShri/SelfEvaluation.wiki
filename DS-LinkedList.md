@@ -7,3 +7,16 @@
 
 ****API design of each data structure**** 
 What are the standard parameters to be passed on
+
+****Boundary conditions for each DS****
+
+For eg. for**Arrays:**
+* null
+* empty values
+* single or double value
+* negative values
+* duplicates
+
+* Is the array sorted , partially sorted
+* space and time constraints etc.
+
