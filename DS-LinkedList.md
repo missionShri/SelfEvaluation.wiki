@@ -13,7 +13,8 @@ What are the standard parameters to be passed on
 For eg. for**Arrays:**
 * null
 * empty values
-* single or double value
+* single or double element array
+* invalid input values
 * negative values
 * duplicates
 
