@@ -18,5 +18,5 @@ For eg. for**Arrays:**
 * duplicates
 
 * Is the array sorted , partially sorted
-* space and time constraints etc.
+* space and time constraints etc. (O(1) space -> no extra space .... in-place editing)
 
