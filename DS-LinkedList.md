@@ -9,18 +9,19 @@
 ???? What are the standard parameters to be passed on ?????
 - Always pass in reference to head (node) for an operation. 
 
-
 ****Boundary conditions for each DS****
-
 * null
 * empty values
 * single or double element array
+* CRUD on the first or last element
 * invalid input values
 * negative values
 * duplicates
 
 * Is the array sorted , partially sorted
 * space and time constraints etc. (O(1) space -> no extra space .... in-place editing)
+* Adjustments to head pointer for single element list or when CRUD-ing first element
+* Only need prev when we were altering the list. Not for other safe operations
 
 * Recursive or iterative 
 
