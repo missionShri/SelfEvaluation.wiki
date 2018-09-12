@@ -9,9 +9,9 @@
 ???? What are the standard parameters to be passed on ?????
 - Always pass in reference to head (node) for an operation. 
 
+
 ****Boundary conditions for each DS****
 
-For eg. for**Arrays:**
 * null
 * empty values
 * single or double element array
