@@ -6,8 +6,8 @@
 - So only (linkedlist==null) shouldn't suffice. Also makes sense to check for (linkedList.getHead) 
 
 ****API design of each data structure**** 
-What are the standard parameters to be passed on:
-
+???? What are the standard parameters to be passed on ?????
+- Always pass in reference to head (node) for an operation. 
 
 ****Boundary conditions for each DS****
 
@@ -24,3 +24,6 @@ For eg. for**Arrays:**
 
 * Recursive or iterative 
 
+***Tricky ones****
+Merge sorted list : https://www.geeksforgeeks.org/merge-two-sorted-linked-lists/
+Swap : https://www.geeksforgeeks.org/swap-nodes-in-a-linked-list-without-swapping-data/
