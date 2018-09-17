@@ -1,13 +1,3 @@
-**API design of each data structure** 
-***
-
-???? What are the standard parameters to be passed on ?????
-
-For all operations :   -> Head node/linkedlist container
-                       -> Value/Node to be CRUD-ed
-                     
-
-
 BASE implementation: https://github.com/missionShri/SelfEvaluation/blob/master/src/com/selfevaluation/base/LinkedList.java
 - Always pass in reference to head (node) for an operation. 
 
