@@ -2,6 +2,15 @@
 
 **Come up with templates perDS-CRUD.** 
 
+**API design of each data structure** 
+***
+
+???? What are the standard parameters to be passed on ?????
+
+For all operations :   -> Head node/linkedlist container
+                       -> Value/Node to be CRUD-ed
+                     
+
 Leetcode : https://leetcode.com/articles/
 
 https://www.geeksforgeeks.org/data-structures/ for the basics:
