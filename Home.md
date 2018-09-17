@@ -3,9 +3,8 @@
 **Come up with templates perDS-CRUD.** 
 
 **API design of each data structure** 
-***
 
-???? What are the standard parameters to be passed on ?????
+???? What are the standard parameters to be passed on, return values ?????
 
 For all operations :   -> Head node/linkedlist container
                        -> Value/Node to be CRUD-ed
