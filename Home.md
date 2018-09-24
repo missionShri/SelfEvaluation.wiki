@@ -10,6 +10,31 @@ For all operations :   -> Head node/linkedlist container
                        -> Value/Node to be CRUD-ed
                      
 ***
+** ```**Data**-Boundary``` conditions for each DS**
+***
+
+* null
+* empty values
+* invalid input values
+* negative values
+* duplicates
+
+* Is the array sorted , partially sorted
+
+***
+** **DS**-Boundary conditions for each DS**
+***
+* zero or single element list
+* CRUD on the first or last element when CRUD-ing first element (for SLL, DLL) or last element (CLL)
+
+***
+** **Compute-Space**-Boundary conditions for each DS**
+***
+* space and time constraints etc. (O(1) space -> no extra space .... in-place editing)
+* Recursive or iterative 
+
+
+***
 
 Leetcode : https://leetcode.com/articles/
 
