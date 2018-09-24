@@ -5,8 +5,8 @@ BASE implementation: https://github.com/missionShri/SelfEvaluation/blob/master/s
 ***
 
 - standardize use of current & prev : https://www.geeksforgeeks.org/linked-list-set-3-deleting-node
-- **Only need prev when we were altering the list. Not for other safe operations** 
-   Also needed for cases when doing CRUD (even addition/updates) before the node
+- **Only need prev when we were altering the list. Not for other safe operations.
+   Also needed for cases when doing CRUD (even addition/updates) before the node.**
 - Much like https://www.geeksforgeeks.org/swap-nodes-in-a-linked-list-without-swapping-data/ , the problem statement is an operation/function within the DS. Classes such as LLOps are utility constructs which contain reference to linkedList as an attribute (which in-turn encapsulates the head node (which is the only pointer to any linkedlist)). So only (linkedlist==null) shouldn't suffice. Also makes sense to check for (linkedList.getHead) 
 
 **Boundary conditions for each DS**
