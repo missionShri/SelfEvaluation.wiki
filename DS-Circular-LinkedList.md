@@ -6,3 +6,5 @@
 * insert after a node
 * insert before .a node
 * insert at a position
+
+Deleting : all above + {deleting a node}
