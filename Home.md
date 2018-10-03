@@ -5,6 +5,7 @@ Algo:
 * https://www.geeksforgeeks.org/fundamentals-of-algorithms/
 * https://www.tutorialspoint.com/data_structures_algorithms/index.htm
 * https://medium.com/algorithms-and-leetcode
+* https://www.quora.com/What-is-backtracking-in-an-algorithm-design
 
 DS:
 * https://www.geeksforgeeks.org/top-10-algorithms-in-interview-questions/
