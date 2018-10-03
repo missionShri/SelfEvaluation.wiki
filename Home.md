@@ -1,12 +1,14 @@
 || Shri ||
 
 Algo:
- https://www.geeksforgeeks.org/top-10-algorithms-in-interview-questions/
+ * https://www.geeksforgeeks.org/top-10-algorithms-in-interview-questions/
 * https://www.tutorialspoint.com/data_structures_algorithms/index.htm
 * https://medium.com/algorithms-and-leetcode
 * https://www.geeksforgeeks.org/fundamentals-of-algorithms/
 
+
 * Leetcode : https://leetcode.com/articles/
+* https://www.geeksforgeeks.org
 
 **Come up with templates perDS-CRUD.** 
 
