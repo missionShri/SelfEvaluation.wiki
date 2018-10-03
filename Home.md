@@ -1,5 +1,13 @@
 || Shri ||
 
+Algo:
+ https://www.geeksforgeeks.org/top-10-algorithms-in-interview-questions/
+* https://www.tutorialspoint.com/data_structures_algorithms/index.htm
+* https://medium.com/algorithms-and-leetcode
+* https://www.geeksforgeeks.org/fundamentals-of-algorithms/
+
+* Leetcode : https://leetcode.com/articles/
+
 **Come up with templates perDS-CRUD.** 
 
 **API design of each data structure** 
@@ -35,9 +43,7 @@ For all operations :   -> Head node/linkedlist container
 
 
 ***
-
-Leetcode : https://leetcode.com/articles/
-https://www.geeksforgeeks.org/top-10-algorithms-in-interview-questions/
+Algorithm types : https://www.quora.com/What-are-differences-between-dynamic-divide-and-conquer-and-greedy-programming
 
 https://www.geeksforgeeks.org/data-structures/ for the basics:
 * https://www.geeksforgeeks.org/overview-of-data-structures-set-1-linear-data-structures/
