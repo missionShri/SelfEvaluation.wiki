@@ -37,6 +37,7 @@ For all operations :   -> Head node/linkedlist container
 ***
 
 Leetcode : https://leetcode.com/articles/
+https://www.geeksforgeeks.org/top-10-algorithms-in-interview-questions/
 
 https://www.geeksforgeeks.org/data-structures/ for the basics:
 * https://www.geeksforgeeks.org/overview-of-data-structures-set-1-linear-data-structures/
