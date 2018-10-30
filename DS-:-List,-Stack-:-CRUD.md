@@ -34,6 +34,7 @@ Deleting : all above + {deleting a node}
 
 **Stack**
 ***
+
 No traversal required
 
 **Tricky ones**
