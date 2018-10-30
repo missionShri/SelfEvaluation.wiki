@@ -26,9 +26,9 @@ Deleting : all above + {deleting a node}
 * After the while loop, First if-condition-check (current == null)
 * Second-if-condition-check
 * DS pointer manipulation
-  ** first perform manipulation on the free-node, to let it take shape of the list pointer
-  ** then transform next/prev of the current list node to start associating to the new node
-  ** finally manipulate the list node 
+  * first perform manipulation on the free-node, to let it take shape of the list pointer
+  * then transform next/prev of the current list node to start associating to the new node
+  * finally manipulate the list node 
 
 **Tricky ones**
 ***
