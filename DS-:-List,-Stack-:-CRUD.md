@@ -1,6 +1,7 @@
 **CRUD in a linked List**
+
 * Insertion in an empty list
-* Insertion in fromt of the list
+* Insertion in front of the list (no traversal required)
 * Insertion at end of the list
 * Insertion in between the nodes
 * insert after a node
@@ -30,6 +31,10 @@ Deleting : all above + {deleting a node}
   * first perform manipulation on the free-node, to let it take shape of the list pointer
   * then transform next/prev of the current list node to start associating to the new node
   * finally manipulate the list node 
+
+**Stack**
+***
+No traversal required
 
 **Tricky ones**
 ***
