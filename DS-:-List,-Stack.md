@@ -19,6 +19,7 @@ Deleting : all above + {deleting a node}
 -Classes such as LLOps are utility constructs which contain reference to linkedList as an attribute (which in-turn encapsulates the head node (which is the only pointer to any linkedlist)). So only (linkedlist==null) shouldn't suffice. Also makes sense to check for (linkedList.getHead) 
 
 - **Pattern for CRUD:**
+***
 * input validation
 * zero-element (null or empty)
 * current = 1st  element (head) & prev = prevToCurrent
