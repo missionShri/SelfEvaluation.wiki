@@ -59,6 +59,12 @@ Suffix Array, Suffix Trees :
 * https://www.hackerearth.com/practice/notes/trie-suffix-tree-suffix-array/
 * https://web.stanford.edu/class/cs97si/
 
+Trie:
+* https://www.geeksforgeeks.org/trie-insert-and-search/
+* https://www.geeksforgeeks.org/advantages-trie-data-structure/
+* https://www.geeksforgeeks.org/pattern-searching-using-suffix-tree/
+* https://www.geeksforgeeks.org/pattern-searching-using-trie-suffixes/
+
 Bit dwindling:
 https://graphics.stanford.edu/~seander/bithacks.html
 
