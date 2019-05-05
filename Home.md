@@ -75,3 +75,8 @@ https://graphics.stanford.edu/~seander/bithacks.html
 
 CS Stanford:
 http://cslibrary.stanford.edu/
+
+Graph:
+https://hackernoon.com/graph-theory-graph-data-structures-and-traversal-algorithms-made-easy-28c7154c9662
+https://www.geeksforgeeks.org/graph-data-structure-and-algorithms/
+https://web.stanford.edu/class/cs97si/06-basic-graph-algorithms.pdf
