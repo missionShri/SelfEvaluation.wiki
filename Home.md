@@ -2,6 +2,8 @@
 
 Algo:
 * Algorithm types : https://www.quora.com/What-are-differences-between-dynamic-divide-and-conquer-and-greedy-programming
+* https://blog.usejournal.com/top-50-dynamic-programming-practice-problems-4208fed71aa3?gi=25acf705227a
+
 * https://www.geeksforgeeks.org/fundamentals-of-algorithms/
 * https://www.tutorialspoint.com/data_structures_algorithms/index.htm
 * https://medium.com/algorithms-and-leetcode
