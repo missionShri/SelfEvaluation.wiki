@@ -82,3 +82,7 @@ Graph:
 * https://hackernoon.com/graph-theory-graph-data-structures-and-traversal-algorithms-made-easy-28c7154c962
 * https://www.geeksforgeeks.org/graph-data-structure-and-algorits/
 * https://web.stanford.edu/class/cs97si/06-basic-graph-algorithms.pdf
+
+Tree:
+* https://www.quora.com/How-are-directed-acyclic-graphs-different-from-trees
+* https://stackoverflow.com/questions/7423401/whats-the-difference-between-the-data-structure-tree-and-graph
