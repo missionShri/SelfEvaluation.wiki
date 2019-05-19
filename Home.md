@@ -90,3 +90,4 @@ Tree:
 Concurrency:
 * https://vijay-vk.github.io/java-concurrency/terminology.html
 * https://dzone.com/articles/a-birds-eye-view-on-java-concurrency-frameworks-1
+* https://doc.akka.io/docs/akka/2.5/general/terminology.html
