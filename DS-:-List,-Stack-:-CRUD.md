@@ -26,7 +26,7 @@ Deleting : all above + {deleting a node}
 * current = 1st  element (head) & prev = prevToCurrent
 * while ( current != last->next && **_other custom condition_** )
 * After the while loop, First if-condition-check (current == null)
-* Second-if-condition-check
+* Second-if-condition-check : **_other custom condition_**
 * DS pointer manipulation
   * first perform manipulation on the free-node, to let it take shape of the list pointer
   * then transform next/prev of the current list node to start associating to the new node
