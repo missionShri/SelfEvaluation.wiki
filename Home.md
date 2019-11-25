@@ -93,4 +93,5 @@ Concurrency:
 * https://doc.akka.io/docs/akka/2.5/general/terminology.html
 
 Http/2:
-* https://developers.google.com/web/fundamentals/performance/http2 & https://www.youtube.com/watch?v=yURLTwZ3ehk 
+* https://developers.google.com/web/fundamentals/performance/http2 
+* https://www.youtube.com/watch?v=yURLTwZ3ehk 
