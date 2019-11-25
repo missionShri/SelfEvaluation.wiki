@@ -91,3 +91,6 @@ Concurrency:
 * https://vijay-vk.github.io/java-concurrency/terminology.html
 * https://dzone.com/articles/a-birds-eye-view-on-java-concurrency-frameworks-1
 * https://doc.akka.io/docs/akka/2.5/general/terminology.html
+
+Http/2:
+* https://developers.google.com/web/fundamentals/performance/http2 & https://www.youtube.com/watch?v=yURLTwZ3ehk 
