@@ -24,7 +24,7 @@ Deleting : all above + {deleting a node}
 * input validation
 * zero-element (null or empty)
 * current = 1st  element (head) & prev = prevToCurrent
-* while ( current != last->next && _other custom condition_ )
+* while ( current != last->next && **_other custom condition_** )
 * After the while loop, First if-condition-check (current == null)
 * Second-if-condition-check
 * DS pointer manipulation
