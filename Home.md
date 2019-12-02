@@ -95,3 +95,8 @@ Concurrency:
 Http/2:
 * https://developers.google.com/web/fundamentals/performance/http2 
 * https://www.youtube.com/watch?v=yURLTwZ3ehk 
+
+Distributed Systems Reading list:
+* https://www.cs.rutgers.edu/~pxk/417/readinglist.html
+* https://github.com/theanalyst/awesome-distributed-systems
+* 
