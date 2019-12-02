@@ -99,4 +99,4 @@ Http/2:
 Distributed Systems Reading list:
 * https://www.cs.rutgers.edu/~pxk/417/readinglist.html
 * https://github.com/theanalyst/awesome-distributed-systems
-* 
+* Google -> 'distributed systems paper explained' and see the suggestions
